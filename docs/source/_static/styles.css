@@ -200,11 +200,7 @@ div#banner_ad {
     font-weight: normal;
     font-size: 0.7em;
   }
-  #banner_ad a
-  {
-    color: initial;
-  }
-
+  
   #banner_ad button.close {
     cursor: pointer;
     position: absolute;
